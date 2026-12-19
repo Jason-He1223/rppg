@@ -2,6 +2,10 @@
 
 本项目使用 **rPPG 生理信号特征**和**嘴部视觉特征**进行 Talking-Face Deepfake Detection，支持 Lip-only 和 rPPG + Lip Fusion 两种模型。
 
+## FakeAVCeleb 与 SyncNet 对齐
+
+[人脸裁剪与时间窗口](syncnet_alignment/README.md) 包含本次 `original_fusion` 的预处理源码摘录、窗口复现脚本和测试。以下原项目说明对应 Celeb-DF++。
+
 ## 文件说明
 
 **src/**
