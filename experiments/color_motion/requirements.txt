@@ -1,0 +1,5 @@
+# Core CPU environment for Python 3.10 or 3.11. For a historical match see requirements-replay.txt.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.5.2

@@ -2,6 +2,10 @@
 
 本项目使用 **rPPG 生理信号特征**和**嘴部视觉特征**进行 Talking-Face Deepfake Detection，支持 Lip-only 和 rPPG + Lip Fusion 两种模型。
 
+## Color-Motion 与自适应残差融合
+
+[实验代码与复现步骤](experiments/color_motion/README.md) 包含 FF++ C23、FakeAVCeleb、DF26 和 Celeb-DF++ 的独立训练、推理、时序打乱实验以及 DF26 等长采样对照。可先使用合成数据验证运行环境，再加载自己的数据或已有缓存。
+
 ## 文件说明
 
 **src/**
